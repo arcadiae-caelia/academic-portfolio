@@ -1,0 +1,36 @@
+:root{color-scheme:light;--page:#f5f4ee;--text:#28332d;--muted:#566359;--accent:#365b48;--hover:#234332;--line:#cbd2c6;--panel:#e7ece3;--focus:#365b48}
+:root[data-theme="dark"]{color-scheme:dark;--page:#18221c;--text:#eceee5;--muted:#becbbf;--accent:#a9d1b2;--hover:#d1e9d5;--line:#485b4c;--panel:#233329;--focus:#b5ddbe}
+html,body,.portrait-layout{background:var(--page);color:var(--text)}
+header,.portrait-layout header{background:var(--page)}
+header,.section,.entry,.institution,.courses li,body>footer,.portrait-layout header .wrap{border-color:var(--line)}
+.eyebrow,.muted,.meta,.date,.entry p,.institution p,.courses span,.courses small,.home-role,.home-contact,footer,.profile-role,.profile-copy .eyebrow{color:var(--muted)}
+a:hover,nav a[aria-current],.date{color:var(--accent)}
+.profile-links a,.contact a{color:var(--accent)}
+.profile-links a:hover,.contact a:hover{color:var(--hover)}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:5px}
+.contact,.fieldnote,.portrait-placeholder{background:var(--panel);border-color:var(--line);color:var(--text)}
+.button{background:var(--accent);border-color:var(--accent);color:var(--page)}
+.topics span{border-color:var(--line);color:var(--muted)}
+.theme-control{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font:12px/1.5 'Source Sans 3',sans-serif;color:var(--muted)}
+.theme-control select{font:inherit;color:var(--text);background:var(--page);border:1px solid var(--line);border-radius:3px;padding:5px 7px;max-width:90px;cursor:pointer}
+.portrait-layout nav{align-items:center}.portrait-layout .nav{gap:20px}.portrait-layout nav{gap:clamp(14px,1.8vw,28px)}
+@media(max-width:1100px){.portrait-layout .nav{flex-wrap:wrap;padding:16px 0}.portrait-layout nav{flex-wrap:wrap}}
+@media(max-width:760px){.theme-control{font-size:11px}.theme-control select{padding:4px}.portrait-layout nav{gap:14px}}
+@media print{.theme-control{display:none}html,body{background:white!important;color:#222!important}}
+.theme-eye{display:block;width:18px;height:18px}
+[data-theme="dark"] .theme-eye{filter:invert(.9)}
+[data-theme="dark"] .profile-portrait img{filter:brightness(.82) contrast(.95)}
+@font-face{font-family:'Source Sans 3';src:url('SourceSans3-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url('SourceSans3-Semibold.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
+nav,.portrait-layout nav,.profile-role{font-family:'Source Sans 3',sans-serif;font-weight:400}
+
+/* Shared type system: Georgia headings, Source Sans 3 reading text and interface. */
+:root{--font-serif:Georgia,serif;--font-sans:'Source Sans 3',sans-serif}
+body{font-family:var(--font-sans)}
+h1,h2,h3,.wordmark{font-family:var(--font-serif)}
+nav,.portrait-layout nav,.profile-role,.theme-control,button,select,input,textarea{font-family:var(--font-sans)}
+.profile-bio,.profile-links,.home-bio,.hero .intro,.detail-page>.lead,.courses strong,.contact a{font-family:var(--font-sans)}
+
+/* Muted botanical colors tailored to each theme. */
+:root{--botanical-sage:#718465;--botanical-violet:#89719d}
+:root[data-theme="dark"]{--botanical-sage:#acc0a3;--botanical-violet:#b9a8ce}

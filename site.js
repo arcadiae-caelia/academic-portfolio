@@ -1,0 +1,3 @@
+document.getElementById('print-cv')?.addEventListener('click',()=>window.print());
+const links=[...document.querySelectorAll('nav a[href^="./#"]')];
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){links.forEach(link=>{if(link.hash==='#'+entry.target.id){link.setAttribute('aria-current','location')}else{link.removeAttribute('aria-current')}})}}},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('section[id]').forEach(section=>observer.observe(section));}
