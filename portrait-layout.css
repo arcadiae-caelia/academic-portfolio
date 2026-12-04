@@ -42,3 +42,9 @@
 
 /* Sage only: omit the separate violet. */
 .portrait-layout::before{content:none}
+
+/* Keep the longer biography proportional to the portrait on desktop. */
+@media(min-width:761px){
+  .profile-copy h1{font-size:clamp(45px,4vw,68px)}
+  .profile-bio{font-size:clamp(17px,1.25vw,18px)}
+}
