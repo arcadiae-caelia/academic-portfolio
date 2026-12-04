@@ -45,6 +45,8 @@
 
 /* Keep the longer biography proportional to the portrait on desktop. */
 @media(min-width:761px){
-  .profile-copy h1{font-size:clamp(45px,4vw,68px)}
+  .profile-copy h1{font-size:clamp(34px,3.5vw,40px);white-space:nowrap}
   .profile-bio{font-size:clamp(17px,1.25vw,18px)}
 }
+
+@media(max-width:760px){.profile-copy h1{font-size:clamp(25px,8vw,40px);white-space:nowrap}}
